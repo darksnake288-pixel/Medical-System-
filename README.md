@@ -1,5 +1,5 @@
 # XtraClinic
-
+# Demo : [click](https://medical-system-eosin.vercel.app/)
 XtraClinic is a responsive medical clinic website built with Next.js. It presents clinic information, medical specialties, team profiles, frequently asked questions, and contact details in a consistent, visitor-friendly interface.
 
 The site uses a navy and teal visual theme, shared navigation and footer components, and responsive layouts intended for mobile, tablet, and desktop screens.
